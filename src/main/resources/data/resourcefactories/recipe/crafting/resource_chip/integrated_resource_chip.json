@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "item": "resourcefactories:advanced_resource_chip"
+    },
+    "#": {
+      "tag": "c:gems/diamond"
+    },
+    "$": {
+      "tag": "c:storage_blocks/redstone"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "resourcefactories:integrated_resource_chip"
+  }
+}

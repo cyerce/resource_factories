@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "tag": "c:ingots/iron"
+    },
+    "$": {
+      "tag": "minecraft:planks"
+    },
+    "@": {
+      "item": "minecraft:redstone_torch"
+    }
+  },
+  "pattern": [
+    "$#$",
+    "#@#",
+    "$#$"
+  ],
+  "result": {
+    "id": "resourcefactories:wooden_factory_casing"
+  }
+}

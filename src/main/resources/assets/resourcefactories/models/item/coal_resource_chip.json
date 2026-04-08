@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "resourcefactories:item/basic_resource_chip",
+    "layer1": "resourcefactories:item/coal"
+  }
+}

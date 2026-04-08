@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "tag": "c:ingots/gold"
+    },
+    "@": {
+      "item": "resourcefactories:iron_diamond_factory"
+    }
+  },
+  "pattern": [
+    "###",
+    "#@#",
+    "###"
+  ],
+  "result": {
+    "id": "resourcefactories:golden_diamond_factory"
+  }
+}

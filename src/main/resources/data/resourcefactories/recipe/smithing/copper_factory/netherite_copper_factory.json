@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "tag": "c:storage_blocks/raw_copper"
+  },
+  "base": {
+    "item": "resourcefactories:netherite_factory_casing"
+  },
+  "result": {
+    "id": "resourcefactories:netherite_copper_factory"
+  },
+  "template": {
+    "item": "resourcefactories:copper_resource_chip"
+  }
+}

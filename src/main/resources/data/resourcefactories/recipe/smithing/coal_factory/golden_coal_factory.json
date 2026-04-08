@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "tag": "c:storage_blocks/coal"
+  },
+  "base": {
+    "item": "resourcefactories:golden_factory_casing"
+  },
+  "result": {
+    "id": "resourcefactories:golden_coal_factory"
+  },
+  "template": {
+    "item": "resourcefactories:coal_resource_chip"
+  }
+}

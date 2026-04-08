@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "resourcefactories:block/wooden_debris_factory"
+  }
+}

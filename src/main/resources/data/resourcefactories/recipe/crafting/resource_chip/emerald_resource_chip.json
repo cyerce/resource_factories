@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "tag": "c:ingots/gold"
+    },
+    "#": {
+      "tag": "c:storage_blocks/emerald"
+    },
+    "$": {
+      "item": "resourcefactories:advanced_resource_chip"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "resourcefactories:emerald_resource_chip"
+  }
+}

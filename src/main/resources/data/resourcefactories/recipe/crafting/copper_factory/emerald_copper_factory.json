@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "tag": "c:gems/emerald"
+    },
+    "@": {
+      "item": "resourcefactories:golden_copper_factory"
+    }
+  },
+  "pattern": [
+    "###",
+    "#@#",
+    "###"
+  ],
+  "result": {
+    "id": "resourcefactories:emerald_copper_factory"
+  }
+}

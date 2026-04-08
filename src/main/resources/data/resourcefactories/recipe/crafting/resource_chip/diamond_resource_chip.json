@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "tag": "c:gems/diamond"
+    },
+    "#": {
+      "tag": "c:storage_blocks/diamond"
+    },
+    "$": {
+      "item": "resourcefactories:integrated_resource_chip"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "resourcefactories:diamond_resource_chip"
+  }
+}

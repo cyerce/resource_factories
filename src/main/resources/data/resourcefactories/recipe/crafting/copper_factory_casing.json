@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "tag": "c:ingots/copper"
+    },
+    "@": {
+      "item": "resourcefactories:wooden_factory_casing"
+    }
+  },
+  "pattern": [
+    "###",
+    "#@#",
+    "###"
+  ],
+  "result": {
+    "id": "resourcefactories:copper_factory_casing"
+  }
+}

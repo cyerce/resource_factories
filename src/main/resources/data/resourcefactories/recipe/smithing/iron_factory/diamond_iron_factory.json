@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "tag": "c:storage_blocks/raw_iron"
+  },
+  "base": {
+    "item": "resourcefactories:diamond_factory_casing"
+  },
+  "result": {
+    "id": "resourcefactories:diamond_iron_factory"
+  },
+  "template": {
+    "item": "resourcefactories:iron_resource_chip"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "replace": false,
+  "values": [
+    "resourcefactories:wooden_factory_casing",
+    "resourcefactories:copper_factory_casing",
+    "resourcefactories:iron_factory_casing",
+    "resourcefactories:golden_factory_casing",
+    "resourcefactories:emerald_factory_casing",
+    "resourcefactories:diamond_factory_casing",
+    "resourcefactories:netherite_factory_casing",
+
+    "resourcefactories:wooden_coal_factory",
+    "resourcefactories:copper_coal_factory",
+    "resourcefactories:iron_coal_factory",
+    "resourcefactories:golden_coal_factory",
+    "resourcefactories:emerald_coal_factory",
+    "resourcefactories:diamond_coal_factory",
+    "resourcefactories:netherite_coal_factory",
+
+    "resourcefactories:wooden_copper_factory",
+    "resourcefactories:copper_copper_factory",
+    "resourcefactories:iron_copper_factory",
+    "resourcefactories:golden_copper_factory",
+    "resourcefactories:emerald_copper_factory",
+    "resourcefactories:diamond_copper_factory",
+    "resourcefactories:netherite_copper_factory",
+
+    "resourcefactories:wooden_iron_factory",
+    "resourcefactories:copper_iron_factory",
+    "resourcefactories:iron_iron_factory",
+    "resourcefactories:golden_iron_factory",
+    "resourcefactories:emerald_iron_factory",
+    "resourcefactories:diamond_iron_factory",
+    "resourcefactories:netherite_iron_factory",
+
+    "resourcefactories:wooden_gold_factory",
+    "resourcefactories:copper_gold_factory",
+    "resourcefactories:iron_gold_factory",
+    "resourcefactories:golden_gold_factory",
+    "resourcefactories:emerald_gold_factory",
+    "resourcefactories:diamond_gold_factory",
+    "resourcefactories:netherite_gold_factory",
+
+    "resourcefactories:wooden_emerald_factory",
+    "resourcefactories:copper_emerald_factory",
+    "resourcefactories:iron_emerald_factory",
+    "resourcefactories:golden_emerald_factory",
+    "resourcefactories:emerald_emerald_factory",
+    "resourcefactories:diamond_emerald_factory",
+    "resourcefactories:netherite_emerald_factory",
+
+    "resourcefactories:wooden_diamond_factory",
+    "resourcefactories:copper_diamond_factory",
+    "resourcefactories:iron_diamond_factory",
+    "resourcefactories:golden_diamond_factory",
+    "resourcefactories:emerald_diamond_factory",
+    "resourcefactories:diamond_diamond_factory",
+    "resourcefactories:netherite_diamond_factory",
+
+    "resourcefactories:wooden_debris_factory",
+    "resourcefactories:copper_debris_factory",
+    "resourcefactories:iron_debris_factory",
+    "resourcefactories:golden_debris_factory",
+    "resourcefactories:emerald_debris_factory",
+    "resourcefactories:diamond_debris_factory",
+    "resourcefactories:netherite_debris_factory"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "tag": "c:storage_blocks/diamond"
+  },
+  "base": {
+    "item": "resourcefactories:wooden_factory_casing"
+  },
+  "result": {
+    "id": "resourcefactories:wooden_diamond_factory"
+  },
+  "template": {
+    "item": "resourcefactories:diamond_resource_chip"
+  }
+}

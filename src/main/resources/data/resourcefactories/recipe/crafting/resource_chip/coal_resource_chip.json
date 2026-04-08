@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "tag": "c:ingots/iron"
+    },
+    "#": {
+      "tag": "c:storage_blocks/coal"
+    },
+    "$": {
+      "item": "resourcefactories:basic_resource_chip"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "resourcefactories:coal_resource_chip"
+  }
+}

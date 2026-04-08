@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "tag": "c:gems/diamond"
+    },
+    "@": {
+      "item": "resourcefactories:emerald_factory_casing"
+    }
+  },
+  "pattern": [
+    "###",
+    "#@#",
+    "###"
+  ],
+  "result": {
+    "id": "resourcefactories:diamond_factory_casing"
+  }
+}

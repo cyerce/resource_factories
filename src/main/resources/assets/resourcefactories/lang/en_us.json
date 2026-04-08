@@ -1,0 +1,93 @@
+{
+  "creativetab.resourcefactories.resource_factories": "Resource Factories",
+
+
+
+  "item.resourcefactories.basic_resource_chip": "Basic Resource Chip",
+  "item.resourcefactories.advanced_resource_chip": "Advanced Resource Chip",
+  "item.resourcefactories.integrated_resource_chip": "Integrated Resource Chip",
+
+  "item.resourcefactories.coal_resource_chip": "Coal Resource Chip",
+  "item.resourcefactories.copper_resource_chip": "Copper Resource Chip",
+  "item.resourcefactories.iron_resource_chip": "Iron Resource Chip",
+  "item.resourcefactories.gold_resource_chip": "Gold Resource Chip",
+  "item.resourcefactories.emerald_resource_chip": "Emerald Resource Chip",
+  "item.resourcefactories.diamond_resource_chip": "Diamond Resource Chip",
+  "item.resourcefactories.debris_resource_chip": "Ancient Debris Resource Chip",
+
+
+
+  "block.resourcefactories.wooden_factory_casing": "Wooden Factory Casing",
+  "block.resourcefactories.copper_factory_casing": "Copper Factory Casing",
+  "block.resourcefactories.iron_factory_casing": "Iron Factory Casing",
+  "block.resourcefactories.golden_factory_casing": "Golden Factory Casing",
+  "block.resourcefactories.emerald_factory_casing": "Emerald Factory Casing",
+  "block.resourcefactories.diamond_factory_casing": "Diamond Factory Casing",
+  "block.resourcefactories.netherite_factory_casing": "Netherite Factory Casing",
+
+  "block.resourcefactories.wooden_coal_factory": "Wooden Coal Factory",
+  "block.resourcefactories.copper_coal_factory": "Copper Coal Factory",
+  "block.resourcefactories.iron_coal_factory": "Iron Coal Factory",
+  "block.resourcefactories.golden_coal_factory": "Golden Coal Factory",
+  "block.resourcefactories.emerald_coal_factory": "Emerald Coal Factory",
+  "block.resourcefactories.diamond_coal_factory": "Diamond Coal Factory",
+  "block.resourcefactories.netherite_coal_factory": "Netherite Coal Factory",
+
+  "block.resourcefactories.wooden_copper_factory": "Wooden Copper Factory",
+  "block.resourcefactories.copper_copper_factory": "Copper Copper Factory",
+  "block.resourcefactories.iron_copper_factory": "Iron Copper Factory",
+  "block.resourcefactories.golden_copper_factory": "Golden Copper Factory",
+  "block.resourcefactories.emerald_copper_factory": "Emerald Copper Factory",
+  "block.resourcefactories.diamond_copper_factory": "Diamond Copper Factory",
+  "block.resourcefactories.netherite_copper_factory": "Netherite Copper Factory",
+
+  "block.resourcefactories.wooden_iron_factory": "Wooden Iron Factory",
+  "block.resourcefactories.copper_iron_factory": "Copper Iron Factory",
+  "block.resourcefactories.iron_iron_factory": "Iron Iron Factory",
+  "block.resourcefactories.golden_iron_factory": "Golden Iron Factory",
+  "block.resourcefactories.emerald_iron_factory": "Emerald Iron Factory",
+  "block.resourcefactories.diamond_iron_factory": "Diamond Iron Factory",
+  "block.resourcefactories.netherite_iron_factory": "Netherite Iron Factory",
+
+  "block.resourcefactories.wooden_gold_factory": "Wooden Gold Factory",
+  "block.resourcefactories.copper_gold_factory": "Copper Gold Factory",
+  "block.resourcefactories.iron_gold_factory": "Iron Gold Factory",
+  "block.resourcefactories.golden_gold_factory": "Golden Gold Factory",
+  "block.resourcefactories.emerald_gold_factory": "Emerald Gold Factory",
+  "block.resourcefactories.diamond_gold_factory": "Diamond Gold Factory",
+  "block.resourcefactories.netherite_gold_factory": "Netherite Gold Factory",
+
+  "block.resourcefactories.wooden_emerald_factory": "Wooden Emerald Factory",
+  "block.resourcefactories.copper_emerald_factory": "Copper Emerald Factory",
+  "block.resourcefactories.iron_emerald_factory": "Iron Emerald Factory",
+  "block.resourcefactories.golden_emerald_factory": "Golden Emerald Factory",
+  "block.resourcefactories.emerald_emerald_factory": "Emerald Emerald Factory",
+  "block.resourcefactories.diamond_emerald_factory": "Diamond Emerald Factory",
+  "block.resourcefactories.netherite_emerald_factory": "Netherite Emerald Factory",
+
+  "block.resourcefactories.wooden_diamond_factory": "Wooden Diamond Factory",
+  "block.resourcefactories.copper_diamond_factory": "Copper Diamond Factory",
+  "block.resourcefactories.iron_diamond_factory": "Iron Diamond Factory",
+  "block.resourcefactories.golden_diamond_factory": "Golden Diamond Factory",
+  "block.resourcefactories.emerald_diamond_factory": "Emerald Diamond Factory",
+  "block.resourcefactories.diamond_diamond_factory": "Diamond Diamond Factory",
+  "block.resourcefactories.netherite_diamond_factory": "Netherite Diamond Factory",
+
+  "block.resourcefactories.wooden_debris_factory": "Wooden Debris Factory",
+  "block.resourcefactories.copper_debris_factory": "Copper Debris Factory",
+  "block.resourcefactories.iron_debris_factory": "Iron Debris Factory",
+  "block.resourcefactories.golden_debris_factory": "Golden Debris Factory",
+  "block.resourcefactories.emerald_debris_factory": "Emerald Debris Factory",
+  "block.resourcefactories.diamond_debris_factory": "Diamond Debris Factory",
+  "block.resourcefactories.netherite_debris_factory": "Netherite Debris Factory",
+
+
+
+  "container.resourcefactories.coal_factory": "Coal Factory",
+  "container.resourcefactories.copper_factory": "Copper Factory",
+  "container.resourcefactories.iron_factory": "Iron Factory",
+  "container.resourcefactories.gold_factory": "Gold Factory",
+  "container.resourcefactories.emerald_factory": "Emerald Factory",
+  "container.resourcefactories.diamond_factory": "Diamond Factory",
+  "container.resourcefactories.debris_factory": "Ancient Debris Factory"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "resourcefactories:block/wooden_factory_casing"
+  },
+  "render_type": "minecraft:cutout"
+}

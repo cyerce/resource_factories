@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "tag": "c:storage_blocks/emerald"
+  },
+  "base": {
+    "item": "resourcefactories:netherite_factory_casing"
+  },
+  "result": {
+    "id": "resourcefactories:netherite_emerald_factory"
+  },
+  "template": {
+    "item": "resourcefactories:emerald_resource_chip"
+  }
+}

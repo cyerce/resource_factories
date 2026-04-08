@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "@": {
+      "tag": "c:gems/diamond"
+    },
+    "#": {
+      "tag": "c:storage_blocks/netherite"
+    },
+    "$": {
+      "item": "resourcefactories:integrated_resource_chip"
+    }
+  },
+  "pattern": [
+    "@#@",
+    "#$#",
+    "@#@"
+  ],
+  "result": {
+    "id": "resourcefactories:debris_resource_chip"
+  }
+}
